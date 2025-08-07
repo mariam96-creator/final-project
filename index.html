@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tempo</title>
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet"/>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- custom -->
+  <link rel="stylesheet" href="index.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar-custom" data-bs-offset="70" tabindex="0">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">TEMPO</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+  
+          <!-- Dropdown Menu -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+  
+              <!-- Deep Dropdown -->
+              <li class="dropdown-submenu position-relative">
+                <a class="dropdown-item dropdown-toggle" href="#">Deep Dropdown</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                  <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                  <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                </ul>
+              </li>
+              <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+              <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+              <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+  
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+
+  <!-- Hero -->
+  <section id="home" class="hero d-flex align-items-center text-center">
+    <div class="overlay"></div>
+    <div class="container position-relative">
+      <h1 class="display-4 fw-bold">Welcome to Tempo</h1>
+      <p class="lead mb-4">We are team of talented designers making websites with Bootstrap</p>
+      <a href="#get-started" class="btn btn-outline-light btn-lg">GET STARTED</a>
+    </div>
+  </section>
+  <!-- About Section -->
+<section id="about"  class="about-section py-5">
+  <div class="container">
+    <!-- Title -->
+    <div class="text-center mb-5">
+      <div class="badge-custom d-inline-block mb-2">ABOUT</div>
+      <h2 class="section-title">Learn More <span class="highlight">About Us</span></h2>
+    </div>
+
+    <div class="row align-items-start gy-4">
+      <!-- Left text -->
+      <div class="col-lg-5">
+        <h3 class="fw-bold mb-3">Voluptatem dignissimos provident quasi</h3>
+        <p class="text-muted mb-4">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit
+        </p>
+        <a href="#about" class="btn btn-outline-pink btn-lg">
+          ABOUT US <span class="ms-1">&gt;</span>
+        </a>
+      </div>
+
+      <!-- Right features -->
+      <div class="col-lg-7">
+        <div class="row gy-4">
+          <div class="col-md-6">
+            <div class="d-flex align-items-start gap-3">
+              <!-- icon -->
+              <div class="icon-wrapper">
+                <!-- suitcase icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bi" viewBox="0 0 24 24">
+                  <path d="M4 7h16v13H4V7z"></path>
+                  <path d="M9 7V5h6v2"></path>
+                  <path d="M4 11h16"></path>
+                </svg>
+              </div>
+              <div>
+                <h5 class="mb-1">Corporis voluptates sit</h5>
+                <p class="small text-muted mb-0">
+                  Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-wrapper">
+                <!-- diamond icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bi" viewBox="0 0 24 24">
+                  <path d="M2 9l10-7 10 7-4 11H6L2 9z"></path>
+                  <path d="M12 2v7"></path>
+                  <path d="M6.5 9h11"></path>
+                  <path d="M4.5 9l3 11h8l3-11"></path>
+                </svg>
+              </div>
+              <div>
+                <h5 class="mb-1">Ullamco laboris nisi</h5>
+                <p class="small text-muted mb-0">
+                  Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-wrapper">
+                <!-- signal/wifi icon -->
+       ل         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bi" viewBox="0 0 24 24">
+                  <circle cx="12" cy="17" r="1.5"></circle>
+                  <path d="M8.53 14.47a5 5 0 0 1 6.94 0"></path>
+                  <path d="M5.05 11.05a9 9 0 0 1 13.9 0"></path>
+                  <path d="M1.5 7.5a13 13 0 0 1 19 0"></path>
+                </svg>
+              </div>
+              <div>
+                <h5 class="mb-1">Labore consequatur</h5>
+                <p class="small text-muted mb-0">
+                  Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-wrapper">
+                <!-- presentation easel icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bi" viewBox="0 0 24 24">
+                  <path d="M3 4h18v12H3V4z"></path>
+                  <path d="M8 16h8"></path>
+                  <path d="M12 16v4"></path>
+                  <path d="M2 20h20"></path>
+                </svg>
+              </div>
+              <div>
+                <h5 class="mb-1">Beatae veritatis</h5>
+                <p class="small text-muted mb-0">
+                  Expedita veritatis consequuntur nihil tempore laudantium vitae denat pacta
+                </p>
+              </div>
+            </div>
+          </div>
+        </div><!-- /.row features -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to top -->
+  <a href="#" class="scroll-top">
+    <div class="circle-btn">
+      <span>&uarr;</span>
+    </div>
+  </a>
+</section>
+<!-- Services Section -->
+<section id="services" class="py-5">
+  <div class="container">
+    <!-- Title -->
+    <div class="text-center mb-5">
+      <div class="badge-custom d-inline-block mb-2">SERVICES</div>
+      <h2 class="section-title">Check Our <span class="highlight">Services</span></h2>
+    </div>
+
+    <!-- Top Cards -->
+    <div class="row g-4 mb-4">
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="service-card h-100">
+          <div class="icon mb-3">
+            <i class="bi bi-activity"></i>
+          </div>
+          <h5 class="mb-2">Lorem Ipsum</h5>
+          <p class="small mb-0">
+            Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi
+          </p>
+        </div>
+      </div>
+    
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="service-card h-100">
+          <div class="icon mb-3">
+            <i class="bi bi-bounding-box"></i>
+          </div>
+          <h5 class="mb-2">Sed ut perspici</h5>
+          <p class="small mb-0">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+          </p>
+        </div>
+      </div>
+    
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="service-card h-100">
+          <div class="icon mb-3">
+            <i class="bi bi-calendar2-week"></i>
+          </div>
+          <h5 class="mb-2">Magni Dolores</h5>
+          <p class="small mb-0">
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+          </p>
+        </div>
+      </div>
+    
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="service-card h-100">
+          <div class="icon mb-3">
+            <i class="bi bi-broadcast-pin"></i>
+          </div>
+          <h5 class="mb-2">Nemo Enim</h5>
+          <p class="small mb-0">
+            At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Bottom Features -->
+    <div class="row g-4">
+      <!-- Box 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-eye fs-4 text-warning"></i>
+          <h6 class="mb-0">Lorem Ipsum</h6>
+        </div>
+      </div>
+    
+      <!-- Box 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-infinity fs-4 text-primary"></i>
+          <h6 class="mb-0">Dolor Sitema</h6>
+        </div>
+      </div>
+    
+      <!-- Box 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-mortarboard fs-4 text-danger"></i>
+          <h6 class="mb-0">Sed perspiciatis</h6>
+        </div>
+      </div>
+    
+      <!-- Box 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-hexagon fs-4 text-purple"></i>
+          <h6 class="mb-0">Magni Dolores</h6>
+        </div>
+      </div>
+    
+      <!-- Box 5 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-shuffle fs-4 text-info"></i>
+          <h6 class="mb-0">Nemo Enim</h6>
+        </div>
+      </div>
+    
+      <!-- Box 6 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-star fs-4 text-warning"></i>
+          <h6 class="mb-0">Eiusmod Tempor</h6>
+        </div>
+      </div>
+    
+      <!-- Box 7 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-dice-5-fill fs-4 text-teal"></i>
+          <h6 class="mb-0">Midela Teren</h6>
+        </div>
+      </div>
+    
+      <!-- Box 8 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-camera-video fs-4 text-indigo"></i>
+          <h6 class="mb-0">Pira Neve</h6>
+        </div>
+      </div>
+    
+      <!-- Box 9 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-command fs-4 text-brown"></i>
+          <h6 class="mb-0">Dirada Pack</h6>
+        </div>
+      </div>
+    
+      <!-- Box 10 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-dribbble fs-4 text-pink"></i>
+          <h6 class="mb-0">Moton Ideal</h6>
+        </div>
+      </div>
+    
+      <!-- Box 11 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-activity fs-4 text-danger"></i>
+          <h6 class="mb-0">Verdo Park</h6>
+        </div>
+      </div>
+    
+      <!-- Box 12 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <i class="bi bi-brightness-high fs-4 text-success"></i>
+          <h6 class="mb-0">Flavor Nivelanda</h6>
+        </div>
+      </div>
+    </div>
+</section>
+<!-- Call To Action Section -->
+<section class="call-to-action">
+  <div class="overlay">
+    <div class="content text-center">
+      <h2>Call To Action</h2>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+      <a href="#" class="btn-cta">Call To Action</a>
+    </div>
+  </div>
+</section>
+<section id="portfolio" class="portfolio">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="sub-title">PORTFOLIO</span>
+      <h2>Check Our <span class="highlight">Portfolio</span></h2>
+      <div class="filter-buttons">
+        <button class="active">All</button>
+        <button>App</button>
+        <button>Card</button>
+        <button>Web</button>
+      </div>
+    </div>
+<!-- Font Awesome icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<div class="portfolio-grid">
+
+  <div class="item">
+    <img src="./images/app1.jpg" alt="Portfolio 1">
+    <div class="overlay">
+      <h5>APP 1</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/proud.jpg" alt="Portfolio 2">
+    <div class="overlay">
+      <h5>APP 2</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/branding.jpg" alt="Portfolio 3">
+    <div class="overlay">
+      <h5>APP 3</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/branding2.jpg" alt="Portfolio 4">
+    <div class="overlay">
+      <h5>APP 4</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/proud2.jpg" alt="Portfolio 5">
+    <div class="overlay">
+      <h5>APP 5</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/app2.jpg" alt="Portfolio 6">
+    <div class="overlay">
+      <h5>APP 6</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/app3.jpg" alt="Portfolio 7">
+    <div class="overlay">
+      <h5>APP 7</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/pranding3.jpg" alt="Portfolio 8">
+    <div class="overlay">
+      <h5>APP 8</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="./images/proud3.jpg" alt="Portfolio 9">
+    <div class="overlay">
+      <h5>APP 9</h5>
+      <p>Lorem ipsum, dolor sit</p>
+      <div class="icons">
+        <a href="#"><i class="fas fa-search-plus"></i></a>
+        <a href="#"><i class="fas fa-link"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<section class="pricing" id="pricing">
+  <div class="container">
+    <span class="sub-title">Pricing</span>
+    <h2>Our Competing <span class="highlight">Prices</span></h2>
+    
+    <div class="pricing-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+      
+      <!-- Free Plan -->
+      <div class="pricing-card">
+        <div class="icon"><i class="fas fa-cube"></i></div>
+        <h5>Free Plan</h5>
+        <div class="price">$0 <small>/month</small></div>
+        <ul>
+          <li><i class="fas fa-check"></i> Quam adipiscing vitae proin</li>
+          <li><i class="fas fa-check"></i> Nec feugiat nisl pretium</li>
+          <li><i class="fas fa-check"></i> Nulla at volutpat diam uteera</li>
+          <li class="disabled"><i class="fas fa-times"></i> Pharetra massa massa ultricies</li>
+          <li class="disabled"><i class="fas fa-times"></i> Massa ultricies mi quis hendrerit</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+
+      <!-- Business Plan -->
+      <div class="pricing-card active">
+        <div class="icon"><i class="fas fa-rocket"></i></div>
+        <h5>Business Plan</h5>
+        <div class="price">$29 <small>/month</small></div>
+        <ul>
+          <li><i class="fas fa-check"></i> Quam adipiscing vitae proin</li>
+          <li><i class="fas fa-check"></i> Nec feugiat nisl pretium</li>
+          <li><i class="fas fa-check"></i> Nulla at volutpat diam uteera</li>
+          <li><i class="fas fa-check"></i> Pharetra massa massa ultricies</li>
+          <li><i class="fas fa-check"></i> Massa ultricies mi quis hendrerit</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+
+      <!-- Developer Plan -->
+      <div class="pricing-card">
+        <div class="icon"><i class="fas fa-paper-plane"></i></div>
+        <h5>Developer Plan</h5>
+        <div class="price">$49 <small>/month</small></div>
+        <ul>
+          <li><i class="fas fa-check"></i> Quam adipiscing vitae proin</li>
+          <li><i class="fas fa-check"></i> Nec feugiat nisl pretium</li>
+          <li><i class="fas fa-check"></i> Nulla at volutpat diam uteera</li>
+          <li><i class="fas fa-check"></i> Pharetra massa massa ultricies</li>
+          <li><i class="fas fa-check"></i> Massa ultricies mi quis hendrerit</li>
+        </ul>
+        <button class="btn">Buy Now</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="faq-section py-5" id="faq">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+      <span class="badge-custom d-inline-block px-4 py-2 rounded-pill text-uppercase fw-semibold"
+            style="background-color: rgba(227, 63, 111, 0.1); color: #e33f6f;">
+        Frequently Asked Questions
+      </span>
+      <h2 class="section-title mt-3" style="font-size: 2.5rem; font-weight: 700; color: #2c2c2c;">
+        Section Title <span style="color: #e33f6f;">Direda Flowed</span>
+      </h2>
+    </div>
+
+    <!-- Accordion -->
+    <div class="accordion" id="faqAccordion">
+  
+      <!-- Item 1 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="false" aria-controls="collapseOne"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Non consectetur a erat nam at lectus urna duis?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida.
+          </div>
+        </div>
+      </div>
+    
+      <!-- Item 2 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                  aria-expanded="false" aria-controls="collapseTwo"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Feugiat scelerisque varius morbi enim nunc faucibus?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices.
+          </div>
+        </div>
+      </div>
+    
+      <!-- Item 3 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                  aria-expanded="false" aria-controls="collapseThree"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Dolor sit amet consectetur adipiscing elit pellentesque?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim.
+          </div>
+        </div>
+      </div>
+    
+      <!-- Item 4 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingFour">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"
+                  aria-expanded="false" aria-controls="collapseFour"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?
+          </button>
+        </h2>
+        <div id="collapseFour" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices.
+          </div>
+        </div>
+      </div>
+    
+      <!-- Item 5 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingFive">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"
+                  aria-expanded="false" aria-controls="collapseFive"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Tempus quam pellentesque nec nam aliquam sem et tortor?
+          </button>
+        </h2>
+        <div id="collapseFive" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est ante in.
+          </div>
+        </div>
+      </div>
+    
+      <!-- Item 6 -->
+      <div class="accordion-item border-0 mb-3 rounded shadow-sm" style="background-color: #fff8fa;">
+        <h2 class="accordion-header" id="headingSix">
+          <button class="accordion-button collapsed bg-transparent px-4 py-3"
+                  type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix"
+                  aria-expanded="false" aria-controls="collapseSix"
+                  style="color: #e83e8c; font-weight: 600; font-size: 1.1rem;">
+            Perspiciatis quod quo quos nulla quo illum ullam?
+          </button>
+        </h2>
+        <div id="collapseSix" class="accordion-collapse collapse">
+          <div class="accordion-body px-4 py-3 text-muted">
+            Enim ea facilis quaerat voluptas quidem et dolorem. Quis et consequatur non sed in suscipit sequi.
+          </div>
+        </div>
+      </div>
+    
+    </div>
+    
+  </div>
+</section>
+<section id="team" class="team-section">
+  <div class="team-label">TEAM</div>
+
+  <h2 class="team-title">
+    Section Title <span class="highlight">Direda Flowed</span>
+  </h2>
+
+  <div class="team-members">
+
+    <!-- Member 1 -->
+    <div class="team-member">
+      <div class="member-img-container">
+        <img src="./images/walter.jpg" alt="Walter White" class="team-member-img">
+        <div class="social-overlay">
+          <a href="#"><i class="fab fa-twitter"></i> </a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <h3 class="team-member-name">Walter White</h3>
+      <p class="team-member-role">Chief Executive Officer</p>
+    </div>
+
+    <!-- Member 2 -->
+    <div class="team-member">
+      <div class="member-img-container">
+        <img src="images/sarah.jpg" alt="Sarah Jhonson" class="team-member-img">
+        <div class="social-overlay">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <h3 class="team-member-name">Sarah Jhonson</h3>
+      <p class="team-member-role">Product Manager</p>
+    </div>
+
+    <!-- Member 3 -->
+    <div class="team-member">
+      <div class="member-img-container">
+        <img src="images/willliam.jpg" alt="William Anderson" class="team-member-img">
+        <div class="social-overlay">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <h3 class="team-member-name">William Anderson</h3>
+      <p class="team-member-role">CTO</p>
+    </div>
+
+    <!-- Member 4 -->
+    <div class="team-member">
+      <div class="member-img-container">
+        <img src="images/amanda.jpg" alt="Amanda Jepson" class="team-member-img">
+        <div class="social-overlay">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <h3 class="team-member-name">Amanda Jepson</h3>
+      <p class="team-member-role">Accountant</p>
+    </div>
+
+  </div>
+</section>
+<section  class="team section-bg">
+  <div class="container">
+    <div class="section-title text-center">
+      <span>TEAM</span>
+      <h2>Our Hardworking <span class="text-danger">Team</span></h2>
+    </div>
+    <div class="row justify-content-center">
+
+      <!-- Team Member 1 -->
+      <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+        <div class="member">
+          <div class="member-img position-relative">
+            <img src="./images/walter.jpg" class="img-fluid" alt="">
+            <div class="social position-absolute top-50 start-50 translate-middle">
+              <a href="#"><i class="fab fa-twitter"></i> </a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="member-info text-center mt-3">
+            <h4>Walter White</h4>
+            <span>Chief Executive Officer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+        <div class="member">
+          <div class="member-img position-relative">
+            <img src="./images/sarah.jpg" class="img-fluid" alt="">
+            <div class="social position-absolute top-50 start-50 translate-middle">
+              <a href="#"><i class="fab fa-twitter"></i> </a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="member-info text-center mt-3">
+            <h4>Sarah Jhonson</h4>
+            <span>Product Manager</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+        <div class="member">
+          <div class="member-img position-relative">
+            <img src="./images/willliam.jpg" class="img-fluid" alt="">
+            <div class="social position-absolute top-50 start-50 translate-middle">
+              <a href="#"><i class="fab fa-twitter"></i> </a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="member-info text-center mt-3">
+            <h4>William Anderson</h4>
+            <span>CTO</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Member 4 -->
+      <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+        <div class="member">
+          <div class="member-img position-relative">
+            <img src="./images/amanda.jpg" class="img-fluid" alt="">
+            <div class="social position-absolute top-50 start-50 translate-middle">
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="member-info text-center mt-3">
+            <h4>Amanda Jepson</h4>
+            <span>Accountant</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ======= Contact Section ======= -->
+<section id="contact" class="contact-section">
+  <h2>Need Help? <span>Contact us</span></h2>
+
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps?q=Downtown%20Conference%20Center%2C%20New%20York&output=embed" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <div class="contact-content">
+    <!-- Left: Contact Info -->
+    <div class="contact-details">
+      <div class="contact-box">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h3>Address</h3>
+          <p>A108 Adam Street, New York, NY 535022</p>
+        </div>
+      </div>
+      <div class="contact-box">
+        <i class="fas fa-phone-alt"></i>
+        <div>
+          <h3>Call Us</h3>
+          <p>+1 5589 55488 55</p>
+        </div>
+      </div>
+      <div class="contact-box">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h3>Email Us</h3>
+          <p>info@example.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Contact Form -->
+    <form class="contact-form">
+      <div class="form-grid">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="text" placeholder="Subject" required />
+        <textarea placeholder="Message" required></textarea>
+      </div>
+      <div class="form-button-container">
+        <button type="submit" class="send-btn">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+<!-- ======= Footer ======= -->
+<footer id="footer" style="background: #000; color: #fff; padding: 60px 0;">
+
+  <div class="container">
+    <div class="row">
+      
+      <!-- Logo and Description -->
+      <div class="col-lg-3 col-md-6 footer-info">
+        <h3><strong>Tempo</strong></h3>
+        <p>
+          Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus.
+        </p>
+        <div class="social-links mt-3">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Useful Links -->
+      <div class="col-lg-3 col-md-6 footer-links">
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">Privacy policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="col-lg-3 col-md-6 footer-links">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Web Design</a></li>
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Product Management</a></li>
+          <li><a href="#">Marketing</a></li>
+          <li><a href="#">Graphic Design</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-3 col-md-6 footer-contact">
+        <h4>Contact Us</h4>
+        <p>
+          A108 Adam Street <br>
+          New York, NY 535022<br>
+          United States <br><br>
+          <strong>Phone:</strong> +1 5589 55488 55<br>
+          <strong>Email:</strong> info@example.com<br>
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="container py-4 text-center" style="border-top: 1px solid #222; margin-top: 40px;">
+    <div>
+      &copy; Copyright <strong>Tempo</strong> All Rights Reserved
+    </div>
+    <div>
+      Designed by <a href="https://bootstrapmade.com/" style="color: #f25587;">BootstrapMade</a>
+    </div>
+  </div>
+
+</footer>
+<!-- End Footer -->
+<a href="#" class="scroll-top" id="scrollTopBtn" title="رجوع لأعلى">
+  <div class="circle-btn">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+</a>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+  document.querySelectorAll('section').forEach((el, index) => {
+    el.setAttribute('data-aos', 'zoom-out');
+    el.setAttribute('data-aos-delay', index * 100);
+    el.setAttribute('data-aos-duration', 1000); 
+  });
+  document.querySelectorAll('.feature-box').forEach((box, index) => {
+    box.setAttribute('data-aos', 'zoom-in');
+    box.setAttribute('data-aos-delay', index * 100);
+  });
+
+  AOS.init({
+    duration: 800,
+    easing: 'ease-out-back',
+    once: true,
+  });
+
+  window.addEventListener('scroll', function () {
+    const navbar = document.querySelector('.navbar-custom');
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
